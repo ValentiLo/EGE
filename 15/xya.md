@@ -1,6 +1,6 @@
 
 
-
+![Схема задачи](xya.png)
 <img " src="https://github.com/ValentiLo/EGE/blob/main/15/xya.png">
 ### Суть задачи
 

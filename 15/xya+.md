@@ -1,3 +1,5 @@
+
+![+++](xya+.png)
 ```
 def f(x,y,a):
     return (x < a) and (y < 3 * a) or (2 * x + y > 128)
